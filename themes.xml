@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.BiggBossHindiTime" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#FF6F00</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#121212</item>
+    </style>
+</resources>
